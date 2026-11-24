@@ -62,8 +62,12 @@ def speak(text):
 
     print("Assistant:", text)
 
-    # Create a fresh engine for every response
     engine = pyttsx3.init()
+
+    voices = engine.getProperty('voices')
+
+    # Select female voice
+    engine.setProperty('voice', voices[1].id)
 
     engine.setProperty("rate", 175)
     engine.setProperty("volume", 1.0)
@@ -72,3 +76,18 @@ def speak(text):
     engine.runAndWait()
 
     engine.stop()
+
+
+
+
+
+# def speak(text):
+
+#     engine = pyttsx3.init()
+
+#     voices = engine.getProperty('voices')
+
+#     for index, voice in enumerate(voices):
+#         print(index, voice.name, voice.id)
+
+#     engine.stop()

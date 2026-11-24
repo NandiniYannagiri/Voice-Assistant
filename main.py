@@ -5,7 +5,7 @@ from voice import listen, speak
 
 
 
-MODEL = "llama3.2:3b"
+MODEL = "llama3.2"
 
 
 def ask_ollama(user_text):
