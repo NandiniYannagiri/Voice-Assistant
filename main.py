@@ -122,7 +122,7 @@ def execute_response(response):
 
 def main():
 
-    speak("Hello. I am your assistant. How can I help you?")
+    speak("Hello. I am your Voice assistant, Siri. How can I help you?")
 
     while True:
 
